@@ -1,5 +1,17 @@
 # StarDroid Universal Patcher V2.2
 
+## V2.2.1 Branding Edition — release candidate validated
+
+Developed by **khuongduyitvl** (original patcher and modifications). Original StarDroid by ToadWarrior; powered by OpenBW.
+
+- Maintainer-reported final functional tests: 10/10 PASS.
+- Game versionCode 223; patcher versionCode 6; signed catalog sequence 4.
+- Branding and credits added; native libraries and original payload assets verified unchanged during build.
+- Supported upstream version remains 1.9.40. Same signing certificate retained.
+- V2.2.1 APK SHA-256: `48870fb7321d98a614fcd47cc37e9cbfd4865281994bff4fea5d99dc49d0921c`.
+
+V2.2.1 release assets and updated source are pending upload from the maintainer's Windows build machine. Until publication, the V2.2.0 release below remains the published baseline. Third-party redistribution rights remain under review.
+
 > **Fork information:** This repository retains the upstream StarDroid source. The V2.2 patcher, modified-engine patches, builder and release assets are maintained in the separate [StarDroid Universal Patcher repository](https://github.com/khuongduyitvl/StarDroid-Universal-Patcher). This fork's main branch is not itself the V2.2 build source.
 >
 > [V2.2 Stable release](https://github.com/khuongduyitvl/StarDroid-Universal-Patcher/releases/tag/v2.2.0) · [V2.2 source](https://github.com/khuongduyitvl/StarDroid-Universal-Patcher/tree/main/V2.2) · [Original StarDroid](https://github.com/kinopiowarrior/StarDroid)
