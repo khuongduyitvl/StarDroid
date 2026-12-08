@@ -1,201 +1,114 @@
-<img src="docs/artwork/pylon-launcher.svg" align="right" width="104" alt="StarDroid pylon icon">
+# StarDroid Universal Patcher V2.2
 
-# StarDroid
+> **Fork information:** This repository retains the upstream StarDroid source. The V2.2 patcher, modified-engine patches, builder and release assets are maintained in the separate [StarDroid Universal Patcher repository](https://github.com/khuongduyitvl/StarDroid-Universal-Patcher). This fork's main branch is not itself the V2.2 build source.
+>
+> [V2.2 Stable release](https://github.com/khuongduyitvl/StarDroid-Universal-Patcher/releases/tag/v2.2.0) · [V2.2 source](https://github.com/khuongduyitvl/StarDroid-Universal-Patcher/tree/main/V2.2) · [Original StarDroid](https://github.com/kinopiowarrior/StarDroid)
 
-**StarCraft and Brood War on Android, with Classic, Remastered and optional Carbot graphics.**
+An unofficial Android patcher for StarDroid 1.9.40, providing optional extended single-player capacity while preserving the original multiplayer engine.
 
-**Latest release · 1.9.40 (build 221) · Android 8.0+ · ARM64 and x86-64**
+**Status: Stable for StarDroid 1.9.40 — upstream author has granted permission to fork, as reported by the maintainer. Third-party distribution rights remain under review.**
 
-[Download APK](https://github.com/kinopiowarrior/StarDroid/releases/download/v1.9.40/StarDroid-1.9.40.apk) · [Release notes](https://github.com/kinopiowarrior/StarDroid/releases/tag/v1.9.40) · [Developer source ZIP](https://github.com/kinopiowarrior/StarDroid/releases/download/v1.9.40/StarDroid-1.9.40-source.zip) · [Discord](https://discord.gg/F2FnjUrtQ)
+## What's new in V2.2
 
-## What’s new in 1.9.40
+- Clean installation guidance for official APKs with a different signer; back up and verify data before uninstalling.
+- Same-signer patched updates retain application data in tested scenarios.
+- Unified Windows builder with release verification, rebuild and catalog approval checks.
+- Catalog sequence 3 is the stable baseline (game versionCode 222).
 
-- Mind Control inherits the previous owner’s research. Feedback appears on its target, and refreshing Defensive Matrix clears the barrier correctly when it ends.
-- The original campaign orders are restored for Dark Templars in *Eye for an Eye*, defenders in *Countdown*, and the simulated nuclear launch in *Emperor’s Fall (Ground Zero)*. Custom scenarios share these fixes.
-- Battlefield audio follows the camera in stereo. Nuclear launches have a text warning and the listener’s advisor. Disabled units, damaged Terran buildings and repeatedly selected critters use their original sounds or effects.
+## Inherited V2.1 features
 
-[All changes in 1.9.40](docs/CHANGES-1.9.40.md)
-
-## Included from 1.9.39
-
-- Numbered control groups skip units disabled by Lockdown, Stasis or Maelstrom. Adding units respects the original selection rules for mines, eggs, critters and mission items.
-- Hallucinations, summoning Archons and groups led by Aldaris show the original commands. Burrowed Zerg, deployed Siege Tanks and Ghosts directing a nuclear strike also get the correct buttons.
-- Workers and transports use the original Return Cargo and Load slots. The Probe’s build menus use the original building positions.
-
-[All changes in 1.9.39](docs/CHANGES-1.9.39.md)
-
-## Included from 1.9.38
-
-- **Gamepad controls** now shows **Hold to expand selection** and **D-pad unit selection** directly. Use **Button assignments** to bind **Command wheel** or **Center cursor lock**.
-- When campaign dialogue finishes during a pause, resuming clears its portrait and caption. If the speaker is still talking, the portrait and caption stay with the line. In missions such as *Countdown*, unit voices also return on resume when that line was the reason they were muted.
-
-[All changes in 1.9.38](docs/CHANGES-1.9.38.md)
-
-## Included from 1.9.37
-
-Unit voices now follow the language of the imported recordings. This fixes a case where Marines spoke German with English selected even though the English clips were installed. If a language is missing recordings, **App Options → Campaign and voices** identifies the missing unit voices. [1.9.37 changes](docs/CHANGES-1.9.37.md)
-
-## Included from 1.9.36
-
-- **Hard campaign AI** is an optional setting under **Game Options → Miscellaneous** during StarCraft and Brood War campaign missions. Enemy bases can send spare combat units on extra attacks and respond sooner to nearby threats. It defaults to off.
-- **Skirmish AI** uses Spider Mines, repositions Siege Tanks and Lurkers under pressure, and adjusts the Zerg air force to enemies it can see. Zerg can mass Devourers against a fleet, bring more Guardians against ground forces and wait for reinforcements before launching a small wave.
-- **Selection and commands** follow the original PC rules for mixed groups, hero portraits, crowded drag selections and building buttons. This includes when a Science Facility can research during add-on construction.
-- **Classic graphics** fix the idle Nexus lights and the gray patch around the doodad in *Countdown*. Custom-match saves load when their cache directory needs to be recreated.
-- **Controls and settings** add four gamepad options, keep your place in App Options and move FPS and order/rally lines into in-game Video Options. Remastered artwork and skins now have their own section.
-
-[All changes in 1.9.36](docs/CHANGES-1.9.36.md)
-
-## Included from 1.9.33
-
-Select Larva stays available during Hatchery and Lair upgrades. Installed content lists console skins, building skins and animated water, with re-import guidance for older Remastered imports. [1.9.33 changes](docs/CHANGES-1.9.33.md)
-
-## Included from 1.9.27
-
-**Fury of the Swarm** now plays through correctly. The enemy Zerg retake lost outposts, Duran announces the new objective, and killing all 30 UED scientists wins the mission. If an older save is already stuck, restart this mission with your existing game data.
-
-### Other changes between 1.9.13 and 1.9.27
-
-- **PC multiplayer over Wi-Fi LAN.** Join a human-only StarCraft: Remastered game hosted on PC in Melee, Free For All or Top vs Bottom. The lobby can transfer a missing map when the host enables sharing. In-game chat and shared pause work across devices. [PC LAN setup](docs/remastered-pc-lan.md)
-- **StarDroid multiplayer.** Find nearby games over Bluetooth or join a room on the same Wi-Fi LAN. StarDroid hosts can offer up to eight player slots and four observer slots.
-- **Startup and updates.** The imported title art and music play while the menu loads. Repeat launches reuse campaign voice checks. Find new releases under **App Options → Check for updates**.
-- **Remastered imports.** The folder picker recognizes installations with hidden build metadata. Selecting an SD card puts new graphics and temporary import files on the card.
-- **Skirmish and controls.** Normal opponents regroup between attack waves, and Terran mixed waves use fewer Firebats. Flying buildings follow the latest landing order and draw in the correct order when they overlap. Simultaneous upgrades play one announcement.
-- **Graphics and replays.** Remastered GPU graphics have optional bloom with enhanced lighting. Replays show actions per minute, and imported Classic UMS replays run shared-force triggers for each active player.
+- Automatic switching between Original Mode and Extended Single Player without manually closing the app.
+- Signed update catalogs with offline installation and HTTPS payload retrieval.
+- Integrated build pipeline for the currently supported upstream release.
+- Updated launcher icon and production patcher.
 
 ## Features
 
-- StarCraft and Brood War campaigns, briefings, cinematics, saves and replays.
-- Classic, Remastered and Carbot artwork for supported battlefield and interface graphics.
-- CPU/GPU rendering options, zoom, widescreen menus, enlarged group icons and an optional FPS overlay.
-- Custom games with computer opponents, optional Hero Mode and local non-UMS observers.
-- Android multiplayer over Bluetooth, Wi-Fi Direct, and Wi-Fi LAN. [PC LAN setup](docs/remastered-pc-lan.md) explains how to join a supported StarCraft: Remastered PC match.
-- **UMS support and common EUD support.** EUD compatibility is partial; not every map or Windows-specific extension works.
-- Touch, mouse, keyboard and gamepad controls, with guides in the Controls menu.
-- Nine built-in interface languages, additional text and voices from installed language packs, map filtering, and ZIP/RAR imports.
+- No root required.
+- Original multiplayer and LAN mode with original engine limits.
+- Extended single-player Melee unit capacity: 1,700 / 3,400 / 5,000 / 7,500 / 10,000.
+- Configurable Melee supply: 200 or 400.
+- Save, load and replay support, with separate extended-mode data.
+- RSA-signed catalogs, SHA-256 payload verification and APK signing certificate checks.
 
-## Included from 1.9.13
+## Dual Engine architecture
 
-- SCVs repair the rescued battlecruiser on Norad II and stop silently when minerals or gas run out.
-- Text and speech can be selected independently across all 13 supported game locales.
-- Fixed larva spawning at the unit limit, siege and cloak commands issued to dying units, and Lurker force fire.
+| Original Mode | Extended Single Player |
+| --- | --- |
+| Original `libopenbw.so` | Modified `libopenbw_sp.so` |
+| Original unit and supply limits | Configurable extended capacity |
+| Original multiplayer / LAN | Single-player only |
 
-For StarDroid multiplayer, update all Android players to the latest release.
+The two engines use separate Android processes and an exclusive session lock. V2.1 shuts down the active engine before launching the other. Extended multiplayer is intentionally excluded.
 
-## Included from 1.9.12
+## Compatibility and installation
 
-- Race-specific announcements, skirmish AI improvements and clearer Nearby connection diagnostics. [Full changes](docs/CHANGES-1.9.12.md)
+- Supported upstream release: StarDroid 1.9.40.
+- Patcher minimum Android version: 8.0 (API 26); actual game compatibility depends on the device.
+- Tested on Sharp Aquos Sense 7 Plus, Android 14, Snapdragon 695 / Adreno 619.
 
-## Included from 1.9.11
+The patcher (`org.stardroid.patcher`) is a separate application. The modified game retains the original package name (`org.openbw.androidtest`) but uses a different signing certificate. Android rejects an in-place installation over the official APK; the two game builds cannot currently coexist. Back up game data before considering any replacement. Do not uninstall the official game merely to try this patch without a verified backup.
 
-- Fixed protected EUD maps such as Poker Defense being rejected in Nearby Multiplayer with “Mission archive has invalid bounds”.
-- Keeps the original map unchanged; editing or repacking the map is not needed.
+After verifying a backup and resolving any signature mismatch, the intended workflow is to install the patcher, select **APPLY PATCH & INSTALL**, approve Android's installation prompt, then select **OPEN STARDROID**. A complete backup of private application data is not guaranteed.
 
-## Included from 1.9.10
+## Download and installation guide
 
-- Developer source downloads now receive a clear explanation when selected as game data.
-- Test files from the developer source are rejected before they can replace working imported data.
-- The patch diagnostic identifies known developer test data already imported and explains how to replace it.
-- Clearer guidance explains which StarCraft files to import and what the patch diagnostic means.
+[Stable release v2.2.0](https://github.com/khuongduyitvl/StarDroid-Universal-Patcher/releases/tag/v2.2.0)
 
-## Included from 1.9.9
+Android users download `StarDroid-Universal-Patcher-V2.2.apk`. The PowerShell builder is for developers only.
 
-- Hardened Classic fallback selection against file-order conflicts during Remastered imports.
-- Installation folder now detects Classic MPQ collections and complete Remastered installations inside the selected folder.
+APK SHA-256: `86cbea91b846f3bc8d9af47d18a853a9f024ccb239b01f30f74d3acb1e9e90a4`.
 
-## Included from 1.9.8
+1. Install the patcher and open it.
+2. Leave the catalog URL empty for the embedded offline payload.
+3. Select **APPLY PATCH & INSTALL**.
+4. If the official game is installed, follow the signature mismatch instructions. Export supported profile/save data and verify your backup before uninstalling the official game. Do not proceed if important data cannot be backed up.
+5. After uninstalling the incompatible official APK, install the patched game using the patcher and approve Android's installation prompt.
+6. Restore supported backed-up data if needed, select **OPEN STARDROID**, and choose Original Mode or Extended Single Player.
 
-- Fixed flashing and displaced shadows during burrowing and unburrowing in Remastered graphics.
+For a compatible existing patched installation, approve the same-signer update without uninstalling. On a device without StarDroid, install the payload directly. Official APK updates cannot overwrite the independently signed patched game.
 
-## Included from 1.9.7
+## Update mechanism
 
-- Restored visible burrow markers for Zerg units in Remastered.
-- Fixed the skipped Dragoon death animation in Remastered.
+V1 installed a fixed prebuilt payload. V2 introduced signed catalogs and compatible payload updates. V2.1 integrates engine switching into the build pipeline.
 
-## Included from 1.9.6
+The patcher installs a verified, prebuilt signed APK; it does not patch arbitrary upstream APKs directly on the phone. A new upstream release must be processed and tested by the builder before a new catalog can be issued. The current builder stops for review on versions newer than 1.9.40; APK signing is a separate step. Future upstream compatibility is not guaranteed.
 
-- Replaced the zoom toggle and View Zoom with side-by-side **Minimum zoom** and **Maximum zoom** percentages.
-- Touch, mouse and controller zoom stay within your chosen limits. Set both percentages alike for a fixed zoom.
+## Validation
 
-## Included from 1.9.5
+User-reported functional results on the test device:
 
-- Fixed HD/GPU slowdown when viewing remembered buildings in fog after loading a save.
-- Added **Player statistics** in App Options for results, game time, combat totals, gathered resources and campaign progress.
+| Test suite | Result |
+| --- | --- |
+| Integrated gameplay and engine switching | 9/9 PASS |
+| Local HTTPS update (test CA build) | 6/6 PASS |
+| Production patcher and offline installation | 6/6 PASS |
+| Total | 21/21 PASS |
 
-Install over the current app without uninstalling. Imports from 1.9 onward remain valid.
+V2.2 additional maintainer-reported tests: update and clean installation 12/12, rebuild gameplay 8/8, catalog security 3/3, RSA signing 3/3, and rejection of a non-increasing versionCode. These are functional tests, not independent benchmarks. Full new-version catalog issuance remains untested.
 
-## Included from 1.9.4
+The production patcher uses standard Android TLS trust. The HTTPS test used a private local server and a test-specific CA; a production update endpoint has not been validated.
 
-- Select Larvae remains available while a Hatchery, Lair or Hive researches or upgrades.
-- Spore Colony requirements no longer list the Creep Colony being morphed.
+## Known limitations
 
-## Included from 1.9.3
-
-**Large unit group icons** appears and takes effect only while Widescreen is enabled. Turning Widescreen off restores normal icons; the saved choice is remembered for next time.
-
-## Included from 1.9.2
-
-Build 181 keeps the selection and move/attack buttons at their original heights when moved into side margins. The Enhanced Lighting fix for Disruption Web is retained. Install over 1.9.2 without uninstalling; no reimport is needed.
-
-- Corrected localized menu labels and Cyrillic game text.
-- Keyboard entry supports standard Android input methods and overlays the game without shrinking its viewport.
-- Added optional touch controls in unused side margins when enough space is available.
-- Improved Remastered group wireframes and control-group replacement.
-- Corrected Protoss warp-in, Disruption Web and Dark Swarm effects in Remastered.
-- Localized campaign mission names. Campaign unlocking remains in App Options.
-
-Install over the existing app without uninstalling. Data already imported since 1.9 remains valid; no reimport is required.
-
-## Included from 1.9.1
-
-- Fixed false “Not enough storage” errors when importing maps.
-- Fixed worker build-menu Cancel for SCVs, Probes and Drones in Classic and Remastered.
-
-Install over 1.9 without uninstalling. **Data already imported for 1.9 remains valid.** Saves, replays, profiles, campaign progress, maps and settings are kept.
-
-See [1.9.1 release notes](https://github.com/kinopiowarrior/StarDroid/releases/tag/v1.9.1).
-
-## Included from 1.9
-
-- GPU rendering for Classic graphics and automatic Remastered rendering optimizations.
-- Local observer mode for non-UMS skirmishes, an FPS counter, and replay/results improvements.
-- Improved installation and ZIP/RAR imports, language handling and map browsing.
-- More common EUD support, including tested Poker Defense command pages and hero purchases. Compatibility remains partial.
-- Campaign, controls and interface fixes, including the Norad II defeat crash.
-
-See [1.9 changes](docs/CHANGES-1.9.md). Weave is the only bundled map; import other maps separately.
-
-## Graphics
-
-Remastered support covers units, terrain, menus, briefings, portraits and campaign artwork. Carbot / StarCraft Cartooned is available when its assets are included in your imported data.
-
-In **App Options**, Classic / Remastered choices appear only when Remastered graphics are installed. The Remastered / Carbot choice appears only when usable Carbot data is installed. The existing SD/HD switch uses your selected HD artwork, including in supported multiplayer matches.
-
-## Install
-
-1. Install **[StarDroid-1.9.40.apk](https://github.com/kinopiowarrior/StarDroid/releases/download/v1.9.40/StarDroid-1.9.40.apk)**. To update, install over the existing app **without uninstalling**.
-2. Import game data if prompted, through **App Options → Import game files**. Choose **Installation folder** or **Files or archives**. Existing game data carries over. If **Installed content** flags missing skins or animated water, re-import your Remastered installation to add them.
-3. Import maps as `.scm`, `.scx`, ZIP or RAR files. Use the same app version on every multiplayer device.
-
-**Use your installed StarCraft game files.** The StarDroid developer source ZIP and GitHub “Source code” downloads contain app code, not playable game data. Do not import them into the app.
-
-**Classic files:** import `StarDat.mpq`, `BrooDat.mpq` and `Patch_rt.mpq`. Import `StarCraft.mpq` and `BroodWar.mpq` from the original installation media for campaigns and movies.
-
-**Remastered / Carbot files:** import the installation folder, or a ZIP/RAR containing the **Data** folder and its matching **.build.info** file together. A complete installation can also supply Classic gameplay data, both campaigns, menus, portraits, music and the included movies. Use the normal game-data importer; separate original MPQs are not required for a fresh complete import.
-
-A fresh Remastered import creates the compatible Classic `patch_rt.mpq` from the installation's effective game data. Existing imports made since 1.9 remain valid, including converted Classic content and graphics. Later imports retain the normal preservation rules. Import a separate legacy `patch_rt.mpq` to replace the patch explicitly.
-
-**Adding Carbot graphics:** if the Carbot option is missing, re-import your complete installation data once. The option appears only when the imported data contains usable Carbot assets.
-
-**Game data is not included.** This is an unofficial fan project, not affiliated with Blizzard Entertainment.
-
-[Player guide](docs/PLAYER-GUIDE.md) · [1.9 changes](docs/CHANGES-1.9.md) · [Checksums](https://github.com/kinopiowarrior/StarDroid/releases/download/v1.9.40/StarDroid-1.9.40-SHA256SUMS.txt) · [Report a bug](https://github.com/kinopiowarrior/StarDroid/issues/new/choose)
-
-## Development
-
-The [complete 1.9.40 developer source archive](https://github.com/kinopiowarrior/StarDroid/releases/download/v1.9.40/StarDroid-1.9.40-source.zip) includes the Android source, engine patches, build instructions and regression tests used for this release.
+- No extended multiplayer support or extended-limit multiplayer synchronization benchmarks.
+- The 10,000-unit setting is an engine capacity, not proof that 10,000 simultaneously active units run smoothly.
+- Remastered graphics performance, FPS, memory consumption and sustained high-unit-count performance have not been systematically benchmarked.
+- Extended capacity selection in Campaign and UMS remains unverified.
+- Newer official StarDroid releases and x86_64 gameplay have not been validated.
 
 ## Credits
 
-Put together by **ToadWarrior**, using [OpenBW](https://github.com/OpenBW/openbw) and community projects. See [third-party credits](THIRD_PARTY.md) and [contributing](CONTRIBUTING.md).
+- [StarDroid](https://github.com/kinopiowarrior/StarDroid) and its contributors.
+- OpenBW contributors.
+- Blizzard Entertainment, creator of StarCraft.
 
-StarCraft and Brood War belong to Blizzard Entertainment. StarCraft Cartooned artwork is by Carbot Animations.
+## Disclaimer and distribution
+
+This is an independent, unofficial project, not endorsed by the original StarDroid developers or Blizzard Entertainment. Users must supply legally obtained game assets.
+
+The upstream author has consented to a fork. Applicable third-party licensing requirements still need review before public redistribution of bundled code and APKs. No blanket license is asserted for upstream code.
+
+## Upstream documentation
+
+See the original [StarDroid README](https://github.com/kinopiowarrior/StarDroid/blob/main/README.md), [player guide](docs/PLAYER-GUIDE.md), [third-party credits](THIRD_PARTY.md), and [contributing guide](CONTRIBUTING.md). Original StarDroid is maintained by ToadWarrior. StarCraft Cartooned artwork is by Carbot Animations.
